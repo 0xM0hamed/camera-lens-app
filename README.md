@@ -15,7 +15,7 @@ A single-file web app for quest #20023. Point your phone at something, capture i
 1. Create a public GitHub repo, for example `camera-lens-app`.
 2. Upload `index.html` to the repo root.
 3. In the repo, go to Settings > Pages, set Source to "Deploy from a branch", branch `main`, folder `/ (root)`. Save.
-4. Wait about a minute. The live URL will be `https://0xM0hamed.github.io/camera-lens-app/`.
+4. Wait about a minute. The live URL will be `https://<YOUR_USERNAME>.github.io/camera-lens-app/`.
 5. Open the live URL on your phone and check that Connect and Capture work.
 6. Submit it at https://github.com/pollinations/pollinations/issues/new?template=app-submission.yml
    - Quest field: `#20023`
