@@ -1,5 +1,9 @@
 # Point your camera and learn what you see
 
+[![Made with pollinations.ai](https://raw.githubusercontent.com/pollinations/pollinations/main/packages/ui/src/brand/badge-made-with.svg)](https://pollinations.ai/?ref=badge)
+
+Live app: https://0xm0hamed.github.io/camera-lens-app/
+
 A single-file web app for quest #20023. Point your phone at something, capture it, and a Pollinations vision model describes it. Users connect their own Pollinations account, so requests are paid from their balance.
 
 - Model: `openai/gpt-5-nano` (cheapest official model that accepts image input, $0.0375/M input tokens, $0.30/M output tokens)
